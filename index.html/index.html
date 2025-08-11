@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO記事生成ツール (プロトタイプ)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>SEO記事生成ツール (プロトタイプ)</h1>
+
+        <div class="step-card">
+            <h2>ステップ1: キーワード分析</h2>
+            <p>分析したいSEOキーワードを入力してください。</p>
+            <div class="input-group">
+                <input type="text" id="keyword-input" placeholder="例：プログラミングスクール おすすめ">
+                <button id="analyze-btn">分析開始</button>
+            </div>
+        </div>
+
+        <div id="loader" class="loader hidden"></div>
+
+        <div id="outline-section" class="step-card hidden">
+            <h2>ステップ2: 構成案の生成</h2>
+            <p>競合サイトの分析が完了しました。以下の頻出トピックを参考に構成案を作成します。</p>
+            <div class="topic-tags" id="topic-tags"></div>
+            <button id="generate-outline-btn">構成案を作成</button>
+        </div>
+
+        <div id="article-section" class="step-card hidden">
+            <h2>ステップ3: 記事の生成</h2>
+            <p>構成案が完成しました。この記事をAIが執筆します。</p>
+            <textarea id="outline-output" rows="10"></textarea>
+            <button id="generate-article-btn">記事を生成</button>
+        </div>
+        
+        <div id="final-article-section" class="step-card hidden">
+            <h2>生成された記事</h2>
+            <div id="article-output" class="article-content"></div>
+             <button onclick="alert('クリップボードにコピーしました！ (実際にはコピーされません)')">記事をコピー</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
